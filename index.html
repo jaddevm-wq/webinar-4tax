@@ -229,8 +229,8 @@
 <div class="cta-mobile" id="cta-mobile"><a class="btn" href="#inscricao">Inscreva-se &rarr;</a></div>
 
 <script>
-  // URL do App da Web do Google Apps Script (ver apps-script.gs). PENDENTE.
-  const SCRIPT_URL = '[URL DO APP DA WEB DO GOOGLE APPS SCRIPT]';
+  // URL do App da Web do Google Apps Script (planilha "Inscritos · Webinar 4Tax 15/12")
+  const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxdgrNRZF5Tj0nHEjRRy4RKAKTVPpETnqHJ_kUe0QtOEO6yJ_aAZXe-UROSqeaTzvJw/exec';
 
   const form = document.getElementById('form-inscricao');
   const erro = document.getElementById('form-erro');
@@ -248,7 +248,7 @@
     d.set('consentimento', 'sim');
     d.append('origem', new URLSearchParams(location.search).get('utm_source') || 'direto');
     try {
-      await fetch(SCRIPT_URL, { method: 'POST', mode: 'no-cors', body: d });
+      await fetch(SCRIPT_URL, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(d) });
       form.style.display = 'none'; sucesso.style.display = 'block';
     } catch (err) {
       btn.disabled = false; btn.innerHTML = 'Inscreva-se &rarr;';
