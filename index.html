@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Webinar 4Tax | Balanço 2026 e Radar 2027</title>
+<meta name="description" content="Webinar 4Tax com Vagner Quito Jr, CEO 4Tax Group. Terça-feira, 15 de dezembro de 2026, 17h30 (horário de Brasília), online via Zoom.">
+<meta property="og:title" content="Webinar 4Tax | Balanço 2026 e Radar 2027">
+<meta property="og:description" content="Tributação, contabilidade e sucessão internacional. 15 de dezembro, 17h30 (Brasília), via Zoom.">
+<!-- Prévia de link (WhatsApp/LinkedIn): exige URL absoluta. Trocar [URL da landing page] pelo endereço do GitHub Pages, ex.: https://usuario.github.io/webinar-4tax -->
+<meta property="og:url" content="[URL da landing page]/">
+<meta property="og:image" content="[URL da landing page]/img/fundo.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #2B3847; --navy-bg: #202D3A; --navy-deep: #1B2432;
+    --bordo: #915959; --bege: #D8C4A2; --creme: #F4F2EE; --card: #ECE9E3;
+    --texto: #3d4854; --texto-2: #6a7480; --claro: #C9CED4; --borda: #DCD6CB;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Urbanist', 'Segoe UI', Helvetica, Arial, sans-serif; color: var(--texto); background: var(--creme); -webkit-font-smoothing: antialiased; }
+  img { display: block; max-width: 100%; }
+  .wrap { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 40px; }
+  .eyebrow { display: inline-flex; align-items: flex-start; gap: 12px; font-size: 13px; font-weight: 700; letter-spacing: 4px; text-transform: uppercase; }
+  .eyebrow::before { content: ""; width: 14px; height: 14px; border-top: 3px solid var(--bordo); border-left: 3px solid var(--bordo); margin-top: 2px; flex: none; }
+  .btn { display: inline-block; background: var(--bordo); color: #fff; font-weight: 700; font-size: 14px; letter-spacing: 2.5px; text-transform: uppercase; text-decoration: none; padding: 18px 34px; border-radius: 3px; border: 0; cursor: pointer; font-family: inherit; transition: background .2s; }
+  .btn:hover { background: #7d4b4b; }
+
+  /* ABERTURA */
+  .hero { position: relative; min-height: 100vh; min-height: 100svh; color: #fff; background: var(--navy-deep); overflow: hidden; display: flex; flex-direction: column; }
+  .hero-bg { position: absolute; inset: 0; background: url('img/fundo.jpg') center 35% / cover no-repeat; filter: saturate(.8) brightness(.92); }
+  .hero-shade { position: absolute; inset: 0; background:
+      radial-gradient(ellipse 60% 45% at 100% 0%, rgba(27,36,50,.9), rgba(27,36,50,0) 75%),
+      linear-gradient(180deg, rgba(27,36,50,.55) 0%, rgba(27,36,50,.12) 20%, rgba(27,36,50,.2) 40%, rgba(27,36,50,.85) 70%, var(--navy-deep) 92%); }
+  .hero .wrap { position: relative; flex: 1; display: flex; flex-direction: column; padding-top: 40px; padding-bottom: 64px; }
+  .topbar { display: flex; justify-content: space-between; align-items: center; }
+  .topbar .eyebrow { color: var(--bege); }
+  .topbar img { width: 112px; }
+  .hero-content { margin-top: auto; padding-top: 120px; }
+  .hero h1 { font-size: clamp(46px, 7.4vw, 92px); font-weight: 800; line-height: 1.0; letter-spacing: -1.5px; }
+  .hero h1 span { display: block; color: var(--bege); }
+  .hero .sub { margin-top: 20px; font-size: clamp(22px, 2.6vw, 32px); font-weight: 300; color: var(--claro); line-height: 1.3; }
+  .hero .lead { margin-top: 22px; max-width: 640px; font-size: 18px; line-height: 1.6; color: #e8e5e0; }
+  .hero-meta { margin-top: 40px; padding-top: 32px; border-top: 1px solid rgba(255,255,255,.14); display: flex; align-items: center; gap: 40px; flex-wrap: wrap; }
+  .when { display: flex; align-items: center; gap: 20px; }
+  .seal { width: 84px; border-radius: 5px; overflow: hidden; background: var(--creme); text-align: center; box-shadow: 0 0 0 5px rgba(145,89,89,.22), 0 10px 24px rgba(0,0,0,.35); flex: none; }
+  .seal-m { background: var(--bordo); color: #fff; font-size: 14px; font-weight: 700; letter-spacing: 4px; padding: 5px 0 4px 4px; }
+  .seal-d { color: var(--navy); font-size: 44px; font-weight: 800; line-height: 1; padding: 8px 0 10px; }
+  .when-day { font-size: 22px; font-weight: 700; color: #fff; }
+  .when-meta { font-size: 16px; color: var(--claro); margin-top: 2px; }
+  .hero-meta .btn { margin-left: auto; }
+
+  /* SOBRE */
+  section { padding: 104px 0; }
+  .sobre .eyebrow, .palestrante .eyebrow { color: var(--bordo); }
+  .sobre h2, .palestrante h2, .inscricao h2 { margin-top: 18px; font-size: clamp(30px, 3.6vw, 42px); font-weight: 800; line-height: 1.15; color: var(--navy); letter-spacing: -.5px; }
+  .sobre-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 64px; align-items: start; }
+  .sobre p.texto { font-size: 18px; line-height: 1.75; color: var(--texto); text-align: justify; margin-top: 22px; }
+  .perguntas { display: grid; gap: 16px; }
+  .pergunta { background: var(--card); padding: 26px 28px; }
+  .pergunta .num { font-size: 13px; font-weight: 700; color: var(--bordo); letter-spacing: 1px; }
+  .pergunta p { margin-top: 8px; font-size: 19px; line-height: 1.45; font-weight: 600; color: var(--navy); }
+
+  /* PALESTRANTE */
+  .palestrante { background: #fff; border-top: 1px solid var(--borda); border-bottom: 1px solid var(--borda); }
+  .pal-grid { display: grid; grid-template-columns: auto 1fr; gap: 48px; align-items: center; }
+  .pal-foto { width: 220px; height: 220px; border-radius: 50%; object-fit: cover; border: 3px solid var(--creme); box-shadow: 0 0 0 1px var(--borda); }
+  .pal-nome { margin-top: 18px; font-size: 32px; font-weight: 800; color: var(--navy); }
+  .pal-cargo { margin-top: 4px; font-size: 18px; color: var(--texto-2); }
+
+  /* INSCRIÇÃO */
+  .inscricao { background: var(--navy-bg); color: #fff; }
+  .insc-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 64px; align-items: start; }
+  .inscricao .eyebrow { color: var(--bege); }
+  .inscricao h2 { color: #fff; }
+  .inscricao .resumo { margin-top: 22px; font-size: 18px; line-height: 1.7; color: var(--claro); }
+  .inscricao .resumo strong { color: #fff; font-weight: 600; }
+  .form-card { background: #fff; color: var(--texto); padding: 40px; border-radius: 4px; }
+  .campos { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .campo { display: flex; flex-direction: column; gap: 7px; }
+  .campo.full { grid-column: 1 / -1; }
+  .campo label { font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--navy); }
+  .campo label small { font-weight: 500; letter-spacing: 0; text-transform: none; color: var(--texto-2); }
+  .campo input { font-family: inherit; font-size: 17px; color: var(--navy); padding: 14px 14px; border: 1px solid var(--borda); border-radius: 3px; background: #fbfaf8; outline: none; transition: border-color .2s; }
+  .campo input:focus { border-color: var(--bordo); background: #fff; }
+  .consent { grid-column: 1 / -1; display: flex; gap: 12px; align-items: flex-start; font-size: 14px; line-height: 1.5; color: var(--texto-2); margin-top: 4px; }
+  .consent input { margin-top: 3px; width: 18px; height: 18px; accent-color: var(--bordo); flex: none; }
+  .form-card .btn { width: 100%; margin-top: 26px; padding: 20px; font-size: 15px; }
+  .form-card .btn[disabled] { opacity: .6; cursor: wait; }
+  .form-erro { display: none; margin-top: 14px; font-size: 14px; color: #8a2f2f; }
+  .sucesso { display: none; text-align: left; }
+  .sucesso .check { width: 52px; height: 52px; border-radius: 50%; background: var(--bordo); display: flex; align-items: center; justify-content: center; }
+  .sucesso h3 { margin-top: 22px; font-size: 28px; font-weight: 800; color: var(--navy); }
+  .sucesso p { margin-top: 12px; font-size: 17px; line-height: 1.65; color: var(--texto); }
+
+  /* RODAPÉ */
+  footer { background: var(--navy-deep); color: var(--claro); padding: 48px 0; font-size: 14px; }
+  footer .wrap { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; }
+  footer img { width: 130px; }
+  footer a { color: var(--claro); }
+
+  /* Botão fixo no celular */
+  .cta-mobile { display: none; }
+
+  @media (max-width: 900px) {
+    .wrap { padding: 0 24px; }
+    section { padding: 72px 0; }
+    .sobre-grid, .insc-grid, .pal-grid { grid-template-columns: 1fr; gap: 36px; }
+    .pal-foto { width: 150px; height: 150px; }
+    .hero .wrap { padding-top: 28px; padding-bottom: 40px; }
+    .topbar img { width: 92px; }
+    .topbar .eyebrow { font-size: 11px; letter-spacing: 3px; }
+    .hero .lead { font-size: 17px; }
+    .hero-meta { gap: 28px; }
+    .hero-meta .btn { margin-left: 0; width: 100%; text-align: center; }
+    .form-card { padding: 28px 22px; }
+    .campos { grid-template-columns: 1fr; }
+    .sobre p.texto { text-align: left; }
+    .cta-mobile { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); background: rgba(27,36,50,.96); backdrop-filter: blur(6px); transform: translateY(110%); transition: transform .25s; }
+    .cta-mobile.show { transform: translateY(0); }
+    .cta-mobile .btn { width: 100%; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ABERTURA -->
+<header class="hero">
+  <div class="hero-bg" role="img" aria-label="Torres comerciais ao anoitecer"></div>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="topbar">
+      <span class="eyebrow">Webinar 4Tax</span>
+      <img src="img/logo-4tax-fundo-escuro.png" alt="4Tax · for your tax planning">
+    </div>
+    <div class="hero-content">
+      <h1>Balanço 2026 <span>e Radar 2027</span></h1>
+      <p class="sub">Tributação, contabilidade e sucessão internacional</p>
+      <p class="lead">O que 2026 mudou no seu patrimônio e nos seus negócios, e quais decisões precisam ser tomadas antes de 2027 começar.</p>
+      <div class="hero-meta">
+        <div class="when">
+          <div class="seal" aria-hidden="true"><div class="seal-m">DEZ</div><div class="seal-d">15</div></div>
+          <div>
+            <div class="when-day">Terça-feira · 17h30</div>
+            <div class="when-meta">Horário de Brasília · 1 hora · Online, via Zoom</div>
+          </div>
+        </div>
+        <a class="btn" href="#inscricao">Inscreva-se &rarr;</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- SOBRE A CONVERSA -->
+<section class="sobre">
+  <div class="wrap sobre-grid">
+    <div>
+      <span class="eyebrow">Sobre a conversa</span>
+      <h2>Uma hora para fechar 2026 e preparar 2027</h2>
+      <p class="texto">O encontro é para quem tem patrimônio, investimentos ou negócios que exigem planejamento tributário, contábil e sucessório, no Brasil e no exterior. Dezembro concentra as últimas decisões que afetam o ano que se encerra e as primeiras que definem o próximo. Em uma hora, Vagner Quito Jr faz o balanço das mudanças de 2026 e apresenta o que já está no radar para 2027.</p>
+    </div>
+    <div class="perguntas">
+      <div class="pergunta"><span class="num">01</span><p>O que as mudanças de 2026 já alteraram na tributação do patrimônio, das empresas e das estruturas no exterior?</p></div>
+      <div class="pergunta"><span class="num">02</span><p>O que revisar na contabilidade e nas obrigações antes dos primeiros prazos de 2027?</p></div>
+      <div class="pergunta"><span class="num">03</span><p>Quais decisões de sucessão internacional convém tomar ainda em dezembro?</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PALESTRANTE E REALIZAÇÃO -->
+<section class="palestrante">
+  <div class="wrap pal-grid">
+    <img class="pal-foto" src="img/vagner-quito-jr.jpg" alt="Vagner Quito Jr">
+    <div>
+      <span class="eyebrow">Palestrante</span>
+      <div class="pal-nome">Vagner Quito Jr</div>
+      <div class="pal-cargo">CEO 4Tax Group</div>
+    </div>
+  </div>
+</section>
+
+<!-- INSCRIÇÃO -->
+<section class="inscricao" id="inscricao">
+  <div class="wrap insc-grid">
+    <div>
+      <span class="eyebrow">Inscrição</span>
+      <h2>Garanta sua participação</h2>
+      <p class="resumo"><strong>Terça-feira, 15 de dezembro de 2026</strong><br>17h30 às 18h30 (horário de Brasília)<br>Online, via Zoom</p>
+      <p class="resumo">Depois da inscrição, você recebe por e-mail o link de acesso ao webinar.</p>
+    </div>
+
+    <div class="form-card">
+      <!-- FORMULÁRIO: envia os dados para a planilha Google (ver apps-script.gs).
+           Cole a URL do App da Web publicado em SCRIPT_URL, no script ao final da página.
+           Se o CRM fornecer um código de formulário, substitua o <form> abaixo por ele. -->
+      <form id="form-inscricao" novalidate>
+        <div class="campos">
+          <div class="campo"><label for="nome">Nome</label><input id="nome" name="nome" type="text" autocomplete="given-name" required></div>
+          <div class="campo"><label for="sobrenome">Sobrenome</label><input id="sobrenome" name="sobrenome" type="text" autocomplete="family-name" required></div>
+          <div class="campo full"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+          <div class="campo"><label for="empresa">Empresa <small>(opcional)</small></label><input id="empresa" name="empresa" type="text" autocomplete="organization"></div>
+          <div class="campo"><label for="cargo">Cargo <small>(opcional)</small></label><input id="cargo" name="cargo" type="text" autocomplete="organization-title"></div>
+          <div class="campo full"><label for="telefone">Celular / WhatsApp <small>(opcional)</small></label><input id="telefone" name="telefone" type="tel" autocomplete="tel" placeholder="(11) 90000-0000"></div>
+          <label class="consent"><input type="checkbox" name="consentimento" id="consentimento" required> <span>Autorizo a 4Tax Group a usar meus dados para enviar o acesso a este webinar e comunicações relacionadas, conforme a LGPD.</span></label>
+        </div>
+        <button class="btn" type="submit">Inscreva-se &rarr;</button>
+        <p class="form-erro" id="form-erro">Preencha nome, sobrenome, um e-mail válido e marque a autorização.</p>
+      </form>
+
+      <div class="sucesso" id="sucesso" role="status" aria-live="polite">
+        <div class="check"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>Inscrição recebida</h3>
+        <p>Obrigado. Você receberá por e-mail o link de acesso ao webinar <strong>Balanço 2026 e Radar 2027</strong>, que acontece na terça-feira, 15 de dezembro, às 17h30 (horário de Brasília).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img src="img/logo-4tax-fundo-escuro.png" alt="4Tax · for your tax planning">
+    <div>Rua Gomes de Carvalho, 768 · 4º andar · São Paulo · <a href="https://4taxgroup.com" target="_blank" rel="noopener">4taxgroup.com</a></div>
+  </div>
+</footer>
+
+<div class="cta-mobile" id="cta-mobile"><a class="btn" href="#inscricao">Inscreva-se &rarr;</a></div>
+
+<script>
+  // URL do App da Web do Google Apps Script (ver apps-script.gs). PENDENTE.
+  const SCRIPT_URL = '[URL DO APP DA WEB DO GOOGLE APPS SCRIPT]';
+
+  const form = document.getElementById('form-inscricao');
+  const erro = document.getElementById('form-erro');
+  const sucesso = document.getElementById('sucesso');
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const d = new FormData(form);
+    const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test((d.get('email') || '').trim());
+    if (!d.get('nome').trim() || !d.get('sobrenome').trim() || !emailOk || !form.consentimento.checked) {
+      erro.style.display = 'block'; return;
+    }
+    erro.style.display = 'none';
+    const btn = form.querySelector('button'); btn.disabled = true; btn.textContent = 'Enviando…';
+    d.set('consentimento', 'sim');
+    d.append('origem', new URLSearchParams(location.search).get('utm_source') || 'direto');
+    try {
+      await fetch(SCRIPT_URL, { method: 'POST', mode: 'no-cors', body: d });
+      form.style.display = 'none'; sucesso.style.display = 'block';
+    } catch (err) {
+      btn.disabled = false; btn.innerHTML = 'Inscreva-se &rarr;';
+      erro.textContent = 'Não foi possível enviar agora. Tente novamente em instantes.';
+      erro.style.display = 'block';
+    }
+  });
+
+  // Botão fixo no celular: aparece depois da abertura e some na área do formulário
+  const cta = document.getElementById('cta-mobile');
+  const hero = document.querySelector('.hero');
+  const insc = document.getElementById('inscricao');
+  let heroVisivel = true, inscVisivel = false;
+  const atualiza = () => cta.classList.toggle('show', !heroVisivel && !inscVisivel);
+  new IntersectionObserver(([en]) => { heroVisivel = en.isIntersecting; atualiza(); }, { threshold: .15 }).observe(hero);
+  new IntersectionObserver(([en]) => { inscVisivel = en.isIntersecting; atualiza(); }, { threshold: .05 }).observe(insc);
+</script>
+</body>
+</html>
